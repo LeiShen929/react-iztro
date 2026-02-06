@@ -240,3 +240,75 @@
 .gender.gender-female {
   color: var(--iztro-color-happy);
 }
+
+@media (max-width: 768px) {
+  .iztro-astrolabe-theme-default {
+    --iztro-star-font-size-big: 12px;
+    --iztro-star-font-size-small: 10px;
+  }
+
+  .iztro-palace {
+    padding: 2px;
+    grid-template-rows: auto auto auto 40px;
+  }
+
+  .iztro-palace-fate {
+    height: 14px;
+  }
+
+  .iztro-palace-footer {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .iztro-palace-name .iztro-palace-name-taichi {
+    font-size: 10px;
+    line-height: 12px;
+  }
+
+  .iztro-palace-center-item {
+    line-height: 18px;
+  }
+
+  .iztro-center-palace ul.basic-info {
+    margin: 6px;
+    column-gap: 10px;
+  }
+
+  .horo-buttons {
+    margin: 6px;
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+
+  .horo-buttons .center-button {
+    padding: 4px 6px;
+  }
+
+  .solar-horoscope {
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 480px) {
+  .iztro-astrolabe-theme-default {
+    --iztro-star-font-size-big: 11px;
+    --iztro-star-font-size-small: 9px;
+  }
+
+  .iztro-palace {
+    padding: 1px;
+    grid-template-rows: auto auto auto 34px;
+  }
+
+  .iztro-palace-name-body {
+    position: static;
+    display: block;
+    margin-top: 2px;
+  }
+
+  .iztro-center-palace ul.basic-info {
+    grid-template-columns: 1fr;
+    row-gap: 4px;
+  }
+}
